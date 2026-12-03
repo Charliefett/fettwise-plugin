@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fettwise": {
+      "type": "http",
+      "url": "https://zrvwiqraqgrifgouzqrn.supabase.co/functions/v1/fettwise-mcp"
+    }
+  }
+}

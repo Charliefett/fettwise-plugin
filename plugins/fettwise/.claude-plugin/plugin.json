@@ -1,0 +1,22 @@
+{
+  "name": "fettwise",
+  "version": "0.5.0",
+  "description": "Free setup, syllabus planner, exam planner and AI dictionary. Connect your Fettwise membership for premium lessons, updates, builds and tools.",
+  "author": {
+    "name": "Fett Ventures LLC",
+    "email": "hello@fettventures.com",
+    "url": "https://library.fettventures.com/"
+  },
+  "homepage": "https://library.fettventures.com/",
+  "repository": "https://github.com/Charliefett/fettwise-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fettwise",
+    "students",
+    "onboarding",
+    "study",
+    "productivity"
+  ],
+  "privacyPolicyUrl": "https://library.fettventures.com/privacy/v2.0.html",
+  "icon": ".claude-plugin/icon.png"
+}

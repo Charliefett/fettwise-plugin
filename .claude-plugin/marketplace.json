@@ -1,0 +1,15 @@
+{
+  "name": "fettwise",
+  "description": "Fettwise: set up and get more out of your AI. Free to install; connect a Fettwise membership to unlock premium lessons, updates and tools.",
+  "owner": {
+    "name": "Fett Ventures LLC",
+    "email": "hello@fettventures.com"
+  },
+  "plugins": [
+    {
+      "name": "fettwise",
+      "source": "./plugins/fettwise",
+      "description": "Free setup, syllabus planner, exam planner and AI dictionary. Connect your Fettwise membership for premium lessons, updates, builds and tools."
+    }
+  ]
+}
